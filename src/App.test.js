@@ -1,8 +1,8 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import {render, screen} from '@testing-library/react';
+import App from './App.jsx';
 
-test('renders learn react link', () => {
+test('renders the login page for unauthenticated users', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText('Go Business')).toBeInTheDocument();
+  expect(screen.getByText('Sign in')).toBeInTheDocument();
 });

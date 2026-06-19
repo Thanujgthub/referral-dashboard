@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# Referral Dashboard Assessment
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Submission by: Thanuj Sai Brahma
 
-## Available Scripts
+This is a Create React App implementation of the Go Business Referral Dashboard assessment.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Login with the assessment authentication API
+- Protected dashboard and referral detail routes using the `jwt_token` cookie
+- Referral overview metrics, service summary, referral link/code copy fields
+- Search and date sorting through the referrals API
+- Client-side pagination with 10 entries per page
+- Referral detail page at `/referral/:id`
+- Public 404 page with a back-to-dashboard link
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Test Credentials
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Email: `admin@example.com`
 
-### `npm test`
+Password: `admin123`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Tech Stack
 
-### `npm run build`
+- React
+- Create React App
+- React Router
+- js-cookie
+- CSS
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Project Setup
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Install dependencies:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+```
 
-### `npm run eject`
+Run the development server:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm start
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Open `http://localhost:3000` in the browser.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Run tests:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+npm test -- --watchAll=false
+```
 
-## Learn More
+Create a production build:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm run build
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Deployment
 
-### Code Splitting
+This project is ready for Vercel deployment.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Recommended Vercel settings:
 
-### Analyzing the Bundle Size
+- Framework preset: Create React App
+- Build command: `npm run build`
+- Output directory: `build`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The included `vercel.json` rewrites all routes to `index.html` so direct browser refreshes on routes like `/referral/48` work correctly.
 
-### Making a Progressive Web App
+## Submission Notes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Do not include `node_modules` in the submitted ZIP file. The project can be restored with `npm install`.
