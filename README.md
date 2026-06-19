@@ -4,6 +4,11 @@ Submission by: Thanuj Sai Brahma
 
 This is a Create React App implementation of the Go Business Referral Dashboard assessment.
 
+## Links
+
+- GitHub Repository: https://github.com/Thanujgthub/referral-dashboard
+- Live Deployment: https://referral-dashboard-five.vercel.app
+
 ## Features
 
 - Login with the assessment authentication API
@@ -58,7 +63,9 @@ npm run build
 
 ## Deployment
 
-This project is ready for Vercel deployment.
+This project is deployed on Vercel:
+
+https://referral-dashboard-five.vercel.app
 
 Recommended Vercel settings:
 
